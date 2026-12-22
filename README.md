@@ -33,7 +33,6 @@ flowchart LR
 
 ## Data cleaning results
 
-<!-- Paste the numbers your pipeline printed in step 2 -->
 | Rule | Rows removed |
 |---|---|
 | Pickup outside the month | 18 |
@@ -45,8 +44,7 @@ flowchart LR
 
 ## Key findings
 
-<!-- Write one plain sentence per question, using numbers from outputs/. Keep each under 25 words. -->
-1. **Busiest hours:** Busiest hours: 6 to 7 PM is the busiest hour, with 205,651 trips in January. 4 to 7 PM is the peak, likely   people leaving work.
+1. **Busiest hours:** 6 to 7 PM is the busiest hour, with 205,651 trips in January. 4 to 7 PM is the peak, likely people leaving work.
 2. **Top revenue zones:** JFK earned $11.1 million, over 3 times Midtown Center on a similar number of trips, because airport trips are longer and cost more.
 3. **Airport vs other trips:** Airport pickups are about 8% of trips but about 22% of revenue, because they average $75 against $23 for other trips.
 4. **Payment mix:** 80% of trips are paid by card. Card trips look $4 more expensive, but only because cash tips aren't recorded. Without tips, both average about $24
@@ -57,7 +55,7 @@ flowchart LR
 Needs Python 3.11 or newer.
 
 ```bash
-git clone git@github.com:Ravikanth483/nyc-taxi-etl-pipeline.git
+git clone https://github.com/Ravikanth483/nyc-taxi-etl-pipeline.git
 cd nyc-taxi-etl-pipeline
 python3 -m venv .venv
 source .venv/bin/activate
@@ -87,7 +85,6 @@ nyc-taxi-etl-pipeline/
 
 ## What I learned
 
-<!-- 3 honest bullets. Recruiters read this. Example: "Real data is messy: X% of rows had ..." -->
 - Real data is messy: 3.6% of the rows were bad and had to be removed, such as trips with no fare, zero distance, or under 1 minute long.
 - I thought cash trips were cheaper or unreported. When I checked, the gap was only tips: card tips are recorded and cash tips are not.
 - My first run failed because the download address was wrong. The error said "failed to resolve", so I replaced it with the address from the official NYC taxi page. It was a one-file fix, because all settings live in config.py
