@@ -96,3 +96,4 @@ nyc-taxi-etl-pipeline/
 
 - Move the raw and clean layers to Azure Data Lake Storage (Project 2)
 - Schedule the pipeline with Azure Data Factory
+Tested from Mac
