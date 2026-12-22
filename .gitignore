@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets (never commit these)
+.env
+
+# Data and database are rebuilt by the pipeline, too big for GitHub
+data/raw/*
+data/processed/*
+warehouse/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!warehouse/.gitkeep
+
+# Mac
+.DS_Store
