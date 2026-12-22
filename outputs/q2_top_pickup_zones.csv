@@ -1,0 +1,11 @@
+borough,zone_name,trips,revenue,avg_trip_value
+Queens,JFK Airport,136970,11109430.0,81.11
+Queens,LaGuardia Airport,87446,5805254.0,66.39
+Manhattan,Midtown Center,139821,3345853.0,23.93
+Manhattan,Upper East Side South,139822,2765098.0,19.78
+Manhattan,Times Sq/Theatre District,102609,2751824.0,26.82
+Manhattan,Upper East Side North,133597,2706102.0,20.26
+Manhattan,Penn Station/Madison Sq West,101940,2455697.0,24.09
+Manhattan,Midtown East,104120,2427439.0,23.31
+Manhattan,Lincoln Square East,101522,2164593.0,21.32
+Manhattan,Midtown North,83459,1965408.0,23.55
